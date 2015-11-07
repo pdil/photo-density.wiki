@@ -4,5 +4,5 @@
 photomap(data, flag = TRUE, top = 50, left = -50, right = 50, bottom = -50)
 ```
 * ```flag``` : whether or not to automatically fit all the photos to the map (if ```TRUE```, bounding box variables are not needed)
-* ```top```, ```left```, ```right```, ```bottom``` : bounding box variables for the photo map, in degrees of longitude and latitude (positive numbers are N and E, negative numbers are S and W)
+* ```top```, ```left```, ```right```, ```bottom``` : bounding box variables for the photo map, in degrees of longitude and latitude (positive (+) numbers are N and E, negative (-) numbers are S and W)
 * Function to check data set for usability (check that all necessary columns exist) 
