@@ -1,5 +1,6 @@
 #### Develop R package
-* Function to create photo density based on given data set and region, for example ```R
+* Function to create photo density based on given data set and region, for example 
+```R
 photomap(data, fitToPhotos = TRUE, top = 50, left = -50, right = 50, bottom = -50)```
   * ```data``` : data set which contains the image file records including location (longitude/latitude in degrees)  
   * ```fitToPhotos``` : whether or not to automatically fit all the photos to the map (if ```TRUE```, bounding box variables are not needed)  
